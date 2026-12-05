@@ -1,0 +1,18 @@
+=============================================
+       MT19937 STREAM CIPHER LAB
+=============================================
+
+Original Plaintext: AAAAAAAAAAAAAA
+Encrypted (HEX): 2be6d8c6fad0027b43db330490b7
+Decrypted Plaintext: AAAAAAAAAAAAAA
+
+Encryption Successful: True
+=== Predictable Token Demonstration ===
+Simulated timestamp: 1796456664
+Demo token: 9381277939951592950
+
+Warning:
+Python random is not suitable for security tokens.
+
+=== Secure Token Demonstration ===
+Secure random token: d1f47ae5b72e33c57596816f1d24aca2
