@@ -1,0 +1,25 @@
+{
+    "assigned_bit_length": 512,
+    "generated_prime": "9741030228122627220666110163426771351468834030761220677243870608665383795958343750532390790736229595471157047358355594916355596190059424725424553142855029",
+    "actual_bit_length": 512,
+    "candidates_tested": 26,
+    "miller_rabin_bases": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37
+    ],
+    "final_candidate_rounds": 12,
+    "total_miller_rabin_rounds": 22,
+    "execution_time_seconds": 0.023072,
+    "independent_verification": true,
+    "generated_at": "2026-12-05T07:03:33.656546"
+}
