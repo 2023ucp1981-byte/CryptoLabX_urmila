@@ -1,0 +1,52 @@
+[
+    {
+        "source": "Linux /dev/urandom",
+        "file_size_bytes": 1048576,
+        "bit_length": 8388608,
+        "byte_frequency_chi_square": 217.70849609375,
+        "byte_frequency_p_value": 0.9563246397644918,
+        "ones": 4196509,
+        "zeros": 4192099,
+        "bit_ones_proportion": 0.5002628564834595,
+        "monobit_test": {
+            "ones": 4196509,
+            "zeros": 4192099,
+            "p_value": 0.4464697210989924
+        },
+        "runs_test": {
+            "runs": 4192825,
+            "expected_runs": 4194302.840802908,
+            "p_value": 0.3074916012481931
+        },
+        "adjacent_byte_serial_correlation": -0.0006923195294857747,
+        "repeated_adjacent_bytes": 3975,
+        "distinct_aligned_4byte_blocks": 262132,
+        "most_common_4byte_block": "0fee7827",
+        "most_common_4byte_block_count": 2
+    },
+    {
+        "source": "OpenSSL rand",
+        "file_size_bytes": 1048576,
+        "bit_length": 8388608,
+        "byte_frequency_chi_square": 295.119140625,
+        "byte_frequency_p_value": 0.04269704717438034,
+        "ones": 4193957,
+        "zeros": 4194651,
+        "bit_ones_proportion": 0.4999586343765259,
+        "monobit_test": {
+            "ones": 4193957,
+            "zeros": 4194651,
+            "p_value": 0.904635527238808
+        },
+        "runs_test": {
+            "runs": 4193708,
+            "expected_runs": 4194303.9712922573,
+            "p_value": 0.680677773222032
+        },
+        "adjacent_byte_serial_correlation": 0.0004437957085761702,
+        "repeated_adjacent_bytes": 4120,
+        "distinct_aligned_4byte_blocks": 262139,
+        "most_common_4byte_block": "9aa0ce9f",
+        "most_common_4byte_block_count": 2
+    }
+]
