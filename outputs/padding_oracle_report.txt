@@ -1,0 +1,12 @@
+PADDING ORACLE ATTACK REPORT
+==================================================
+
+Attack: AES-CBC Padding Oracle Attack
+Padding Scheme: PKCS#7
+Block Size: 16 bytes
+
+Recovered Plaintext:
+Padding oracle attacks demonstrate why CBC padding validation must be authenticated securely.
+
+Total Oracle Queries: 12549
+Attack Status: Successful

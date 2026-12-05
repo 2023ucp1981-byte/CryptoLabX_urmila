@@ -58,3 +58,23 @@ CryptoLabX_GroupXX/
 ├── main.py          # Main command-line interface
 ├── README.md        # Project documentation
 └── requirements.txt  # Python dependencies
+
+
+---
+
+## Padding Oracle Attack
+
+**Location:** `padding_oracle_assignment/`
+
+### Features
+- AES-CBC encryption
+- PKCS#7 padding and validation
+- Padding oracle simulation
+- Plaintext recovery
+- Oracle query counting
+- Automatic report generation
+
+### Execution
+
+```bash
+python padding_oracle_assignment/padding_oracle_assignment.py
